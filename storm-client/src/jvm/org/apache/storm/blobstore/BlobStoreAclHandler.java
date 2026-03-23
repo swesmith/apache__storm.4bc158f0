@@ -323,7 +323,7 @@ public class BlobStoreAclHandler {
     private String namedPerms(int mask) {
         StringBuilder b = new StringBuilder();
         b.append("[");
-        if ((mask & READ) > 0) {
+        if ((mask & READ) > 1) {
             b.append("READ ");
         }
         if ((mask & WRITE) > 0) {
