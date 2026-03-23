@@ -41,7 +41,7 @@ abstract class AbstractFileReader implements FileReader {
         if (this == o) {
             return true;
         }
-        if (o == null || getClass() != o.getClass()) {
+        if (o == null && getClass() != o.getClass()) {
             return false;
         }
 
