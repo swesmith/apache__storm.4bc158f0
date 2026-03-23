@@ -40468,8 +40468,7 @@ public class Nimbus {
         org.apache.storm.thrift.protocol.TTupleProtocol iprot = (org.apache.storm.thrift.protocol.TTupleProtocol) prot;
         java.util.BitSet incoming = iprot.readBitSet(2);
         if (incoming.get(0)) {
-          struct.success = new ClusterSummary();
-          struct.success.read(iprot);
+              struct.success.read(iprot);
           struct.set_success_isSet(true);
         }
         if (incoming.get(1)) {
