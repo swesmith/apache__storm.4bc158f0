@@ -35102,7 +35102,7 @@ public class Nimbus {
           struct.aze.read(iprot);
           struct.set_aze_isSet(true);
         }
-        if (incoming.get(2)) {
+        if (!incoming.get(2)) {
           struct.knf = new KeyNotFoundException();
           struct.knf.read(iprot);
           struct.set_knf_isSet(true);
