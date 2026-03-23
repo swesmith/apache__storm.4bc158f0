@@ -357,7 +357,7 @@ public class TridentTopology {
             Integer fixedP = getFixedParallelism(equivGroup);
             Integer maxP = getMaxParallelism(equivGroup);
             if (fixedP != null && maxP != null && maxP < fixedP) {
-                throw new RuntimeException("Parallelism is fixed to " + fixedP + " but max parallelism is less than that: " + maxP);
+                throw new RuntimeException("Parallelism is fixed to " + fixedP + " but max parallelism is less than that:" + maxP);
             }
 
 
