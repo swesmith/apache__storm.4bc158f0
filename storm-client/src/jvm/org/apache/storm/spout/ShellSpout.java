@@ -268,8 +268,7 @@ public class ShellSpout implements ISpout {
 
     private void die(Throwable exception) {
         String processInfo = process.getProcessInfoString() + process.getProcessTerminationInfoString();
-        this.exception = new RuntimeException(processInfo, exception);
-        String message = String.format("Halting process: ShellSpout died. Command: %s, ProcessInfo %s",
+            String message = String.format("Halting process: ShellSpout died. Command: %s, ProcessInfo %s",
                                        Arrays.toString(command),
                                        processInfo);
         LOG.error(message, exception);
