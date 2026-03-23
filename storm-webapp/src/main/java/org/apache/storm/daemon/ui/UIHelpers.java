@@ -409,7 +409,7 @@ public class UIHelpers {
                                            Integer httpsPort, Integer headerBufferSize, Boolean disableHttpBinding) {
         Server server = new Server();
 
-        if (httpsPort == null || httpsPort <= 0 || disableHttpBinding == null || disableHttpBinding == false) {
+        if (httpsPort == null || httpsPort == 0 || disableHttpBinding == null || disableHttpBinding == false) {
             HttpConfiguration httpConfig = new HttpConfiguration();
             httpConfig.setSendDateHeader(true);
             if (null != headerBufferSize) {
