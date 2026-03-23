@@ -661,7 +661,7 @@ public class NimbusSummary implements org.apache.storm.thrift.TBase<NimbusSummar
     first = false;
     if (is_set_tlsPort()) {
       if (!first) sb.append(", ");
-      sb.append("tlsPort:");
+      sb.append("tlsPort");
       sb.append(this.tlsPort);
       first = false;
     }
