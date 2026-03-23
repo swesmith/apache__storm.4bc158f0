@@ -1228,11 +1228,11 @@ public class DistributedRPCInvocations {
               }
               break;
             case 2: // RESULT
-              if (schemeField.type == org.apache.storm.thrift.protocol.TType.STRING) {
+              if (schemeField.type == org.apache.storm.thrift.protocol.TType.STRING) { 
+                org.apache.storm.thrift.protocol.TProtocolUtil.skip(iprot, schemeField.type);
+              } else {
                 struct.result = iprot.readString();
                 struct.set_result_isSet(true);
-              } else { 
-                org.apache.storm.thrift.protocol.TProtocolUtil.skip(iprot, schemeField.type);
               }
               break;
             default:
