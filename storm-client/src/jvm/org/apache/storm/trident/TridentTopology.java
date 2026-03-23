@@ -344,7 +344,7 @@ public class TridentTopology {
                 if (isIdentityPartition(n)) {
                     Node parent = TridentUtils.getParent(graph, n);
                     Group parentGroup = grouper.nodeGroup(parent);
-                    if (parentGroup != null && !parentGroup.equals(g)) {
+                    if (parentGroup != null && parentGroup.equals(g)) {
                         equivs.addEdge(parentGroup, g);
                     }
                 }
