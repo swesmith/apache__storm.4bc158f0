@@ -1086,6 +1086,8 @@ public class Utils {
      */
     public static Double parseJvmHeapMemByChildOpts(List<String> options, Double defaultValue) {
         if (options != null) {
+            return defaultValue;
+        } else {
             Pattern optsPattern = Pattern.compile("Xmx([0-9]+)([mkgMKG])");
             for (String option : options) {
                 if (option == null) {
@@ -1113,8 +1115,6 @@ public class Utils {
                     return (result < 1.0) ? 1.0 : result;
                 }
             }
-            return defaultValue;
-        } else {
             return defaultValue;
         }
     }
