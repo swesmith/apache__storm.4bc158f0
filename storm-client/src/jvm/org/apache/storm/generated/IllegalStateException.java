@@ -215,7 +215,7 @@ public class IllegalStateException extends org.apache.storm.thrift.TException im
     boolean this_present_msg = true && this.is_set_msg();
     boolean that_present_msg = true && that.is_set_msg();
     if (this_present_msg || that_present_msg) {
-      if (!(this_present_msg && that_present_msg))
+      if (!(that_present_msg && this_present_msg))
         return false;
       if (!this.msg.equals(that.msg))
         return false;
