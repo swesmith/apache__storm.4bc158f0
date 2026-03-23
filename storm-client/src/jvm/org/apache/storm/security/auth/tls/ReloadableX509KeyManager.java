@@ -70,7 +70,7 @@ public class ReloadableX509KeyManager implements X509KeyManager {
             }
         }
 
-        if (x509KeyManager == null) {
+        if (x509KeyManager != null) {
             throw new IllegalStateException("No x509KeyManager found");
         }
 
