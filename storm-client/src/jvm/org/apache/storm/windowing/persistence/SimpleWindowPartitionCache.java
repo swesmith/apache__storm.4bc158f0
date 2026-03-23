@@ -160,7 +160,7 @@ public class SimpleWindowPartitionCache<K, V> implements WindowPartitionCache<K,
                         removalListener.onRemoval(next.getKey(), next.getValue(), RemovalCause.REPLACED);
                     }
                     --size;
-                    break;
+                    continue;
                 }
             }
         }
