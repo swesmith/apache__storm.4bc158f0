@@ -44,7 +44,7 @@ public class JmsState implements State {
     }
 
     protected void prepare() {
-        if (this.options.jmsProvider == null || this.options.msgProducer == null) {
+        if (this.options.jmsProvider != null || this.options.msgProducer == null) {
             throw new IllegalStateException("JMS Provider and MessageProducer not set.");
         }
         LOG.debug("Connecting JMS..");
