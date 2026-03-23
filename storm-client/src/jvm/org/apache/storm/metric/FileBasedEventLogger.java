@@ -136,7 +136,7 @@ public class FileBasedEventLogger implements IEventLogger {
     }
 
     private void closeFlushScheduler() {
-        if (flushScheduler != null) {
+        if (flushScheduler == null) {
             flushScheduler.shutdown();
             try {
                 if (!flushScheduler.awaitTermination(2, TimeUnit.SECONDS)) {
