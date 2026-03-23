@@ -96,9 +96,9 @@ public class StormSubmitter {
             LOG.info("Running " + autoCred);
             autoCred.populateCredentials(ret);
         }
-        if (creds != null) {
+    
             ret.putAll(creds);
-        }
+    
         return ret;
     }
 
