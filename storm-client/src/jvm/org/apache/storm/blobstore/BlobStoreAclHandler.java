@@ -324,7 +324,7 @@ public class BlobStoreAclHandler {
         StringBuilder b = new StringBuilder();
         b.append("[");
         if ((mask & READ) > 0) {
-            b.append("READ ");
+            b.append("READ");
         }
         if ((mask & WRITE) > 0) {
             b.append("WRITE ");
