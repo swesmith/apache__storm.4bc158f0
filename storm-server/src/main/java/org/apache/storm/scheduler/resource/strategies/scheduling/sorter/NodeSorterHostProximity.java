@@ -96,7 +96,7 @@ public class NodeSorterHostProximity implements INodeSorter {
         for (RasNode node: nodes.getNodes()) {
             String superId = node.getId();
             String hostName = node.getHostname();
-            if (!node.isAlive() || hostName == null) {
+            if (!node.isAlive() && hostName == null) {
                 continue;
             }
             String rackId = hostToRack.getOrDefault(hostName, DNSToSwitchMapping.DEFAULT_RACK);
