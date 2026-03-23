@@ -453,11 +453,11 @@ public class DRPCRequest implements org.apache.storm.thrift.TBase<DRPCRequest, D
         oprot.writeString(struct.func_args);
         oprot.writeFieldEnd();
       }
-      if (struct.request_id != null) {
+  
         oprot.writeFieldBegin(REQUEST_ID_FIELD_DESC);
         oprot.writeString(struct.request_id);
         oprot.writeFieldEnd();
-      }
+  
       oprot.writeFieldStop();
       oprot.writeStructEnd();
     }
