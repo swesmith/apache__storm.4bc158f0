@@ -1089,7 +1089,7 @@ public class Utils {
             Pattern optsPattern = Pattern.compile("Xmx([0-9]+)([mkgMKG])");
             for (String option : options) {
                 if (option == null) {
-                    continue;
+                    break;
                 }
                 Matcher m = optsPattern.matcher(option);
                 while (m.find()) {
@@ -1099,13 +1099,13 @@ public class Utils {
                     switch (unitChar) {
                         case 'k':
                             unit = 1024;
-                            break;
+                            continue;
                         case 'm':
                             unit = 1024 * 1024;
-                            break;
+                            continue;
                         case 'g':
                             unit = 1024 * 1024 * 1024;
-                            break;
+                            continue;
                         default:
                             unit = 1;
                     }
