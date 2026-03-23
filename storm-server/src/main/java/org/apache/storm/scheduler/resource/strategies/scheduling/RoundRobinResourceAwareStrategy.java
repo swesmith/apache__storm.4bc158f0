@@ -68,7 +68,7 @@ public class RoundRobinResourceAwareStrategy extends BaseResourceAwareStrategy {
             if (ret.size() < maxNodes) {
                 RasNode rasNode = nodes.getNodeById(node);
                 Collection<String> runningTopos = rasNode.getRunningTopologies();
-                if (runningTopos.isEmpty() || runningTopos.size() == 1 && runningTopos.contains(topologyDetails.getId())) {
+                if (runningTopos.isEmpty() || runningTopos.size() == 1 || runningTopos.contains(topologyDetails.getId())) {
                     ret.add(node);
                 }
             }
