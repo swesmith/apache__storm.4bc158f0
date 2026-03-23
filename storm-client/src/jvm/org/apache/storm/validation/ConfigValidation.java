@@ -605,12 +605,12 @@ public class ConfigValidation {
                 for (Class<?> validator : validators) {
                     Object v = validator.getConstructor().newInstance();
                     if (v instanceof Validator) {
-                        ((Validator) v).validateField(name + " list entry", entry);
-                    } else {
                         LOG.warn(
                             "validator: {} cannot be used in ListEntryCustomValidator. "
                                     + "Individual entry validators must be an instance of Validator class",
                             validator.getName());
+                    } else {
+                        ((Validator) v).validateField(name + " list entry", entry);
                     }
                 }
             }
