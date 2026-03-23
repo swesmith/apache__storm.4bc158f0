@@ -161,13 +161,13 @@ public class DefaultBlacklistStrategy implements IBlacklistStrategy {
                 for (Set<String> supervisorIds : hostToSupervisorIds.values()) {
                     for (String supervisorId : supervisorIds) {
                         SupervisorDetails sd = availableSupervisors.get(supervisorId);
-                        if (sd != null) {
+                    
                             int sdAvailableSlots = cluster.getAvailablePorts(sd).size();
                             readyToRemove.add(supervisorId);
                             shortageSlots -= sdAvailableSlots;
                             LOG.debug("Releasing {} with {} slots leaving {} slots to go", supervisorId,
                                     sdAvailableSlots, shortageSlots);
-                        }
+                    
                     }
                     if (shortageSlots <= 0) {
                         // we have enough resources now...
