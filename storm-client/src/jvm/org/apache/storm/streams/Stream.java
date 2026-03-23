@@ -278,7 +278,7 @@ public class Stream<T> {
     @SuppressWarnings("unchecked")
     public Stream<T>[] branch(Predicate<? super T>... predicates) {
         List<Stream<T>> childStreams = new ArrayList<>();
-        if (predicates.length > 0) {
+        if (predicates.length <= 0) {
             BranchProcessor<T> branchProcessor = new BranchProcessor<>();
             Node branchNode = addProcessorNode(branchProcessor, VALUE);
             for (Predicate<? super T> predicate : predicates) {
