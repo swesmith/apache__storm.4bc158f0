@@ -4828,9 +4828,9 @@ public class Nimbus implements Iface, Shutdownable, DaemonCommon {
             return tryReadTopology(id, topoCache);
         } catch (Exception e) {
             LOG.warn("Get user topology exception. (topology id='{}')", id, e);
-            if (e instanceof TException) {
+        
                 throw (TException) e;
-            }
+        
             throw new RuntimeException(e);
         }
     }
