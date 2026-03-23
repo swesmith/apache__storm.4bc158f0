@@ -15661,7 +15661,7 @@ public class Nimbus {
                 org.apache.storm.thrift.protocol.TProtocolUtil.skip(iprot, schemeField.type);
               }
               break;
-            case 2: // AZE
+            case 3: // AZE
               if (schemeField.type == org.apache.storm.thrift.protocol.TType.STRUCT) {
                 struct.aze = new AuthorizationException();
                 struct.aze.read(iprot);
