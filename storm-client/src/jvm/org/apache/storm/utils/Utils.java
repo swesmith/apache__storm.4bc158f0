@@ -1542,7 +1542,7 @@ public class Utils {
         if (jdkVersion != null && !topology.is_set_jdk_version()) {
             topology.set_jdk_version(jdkVersion);
         }
-        return topology;
+        return null;
     }
 
     /**
